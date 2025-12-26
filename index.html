@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skollab - Politique de Confidentialité & Conditions</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&display=swap');
+        
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #ffffff;
+            color: #000000;
+            scroll-behavior: smooth;
+        }
+
+        .gradient-text {
+            background: linear-gradient(90deg, #a78bfa, #60a5fa);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, #a78bfa 0%, #60a5fa 100%);
+            color: white;
+            transition: opacity 0.3s;
+        }
+
+        .btn-primary:hover {
+            opacity: 0.9;
+        }
+
+        .lang-btn {
+            border: 1px solid #e5e7eb;
+            color: #6b7280;
+        }
+
+        .lang-btn.active {
+            background: #000000;
+            color: #ffffff;
+            border-color: #000000;
+        }
+
+        .section-card {
+            border-bottom: 1px solid #f3f4f6;
+            padding-bottom: 2rem;
+        }
+
+        .badge {
+            background: #f3f0ff;
+            color: #7c3aed;
+            padding: 4px 12px;
+            border-radius: 99px;
+            font-size: 0.7rem;
+            font-weight: 700;
+            text-transform: uppercase;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full z-50 px-6 py-6 flex justify-between items-center bg-white/80 backdrop-blur-lg border-b border-gray-100">
+        <div class="text-2xl font-extrabold tracking-tight">SKOLLAB<span class="text-blue-400">.</span></div>
+        <div class="flex gap-2">
+            <button onclick="setLanguage('fr')" id="btn-fr" class="lang-btn active px-4 py-1 text-xs rounded-full font-semibold">FR</button>
+            <button onclick="setLanguage('en')" id="btn-en" class="lang-btn px-4 py-1 text-xs rounded-full font-semibold">EN</button>
+        </div>
+    </nav>
+
+    <main class="max-w-4xl mx-auto pt-32 pb-20 px-6">
+        
+        <!-- Header -->
+        <header class="mb-16">
+            <div class="badge mb-4">Légal & Confidentialité</div>
+            <h1 id="main-title" class="text-4xl md:text-5xl font-extrabold mb-4">Connecter les marques et les créateurs.</h1>
+            <p id="sub-title" class="text-gray-500 text-lg">Conditions d'utilisation pour Skollab Marque & Skollab Creator.</p>
+        </header>
+
+        <!-- Content Area -->
+        <div id="content" class="space-y-12">
+            <!-- Dynamically loaded content -->
+        </div>
+
+        <!-- Support Footer -->
+        <div class="mt-20 p-10 bg-gray-50 rounded-3xl border border-gray-100 text-center">
+            <h3 id="footer-title" class="text-2xl font-bold mb-2">Une question sur vos données ?</h3>
+            <p id="footer-desc" class="text-gray-500 mb-8">Notre équipe juridique est là pour vous aider à comprendre comment Skollab protège votre activité.</p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="mailto:legal@skollab.tg" class="btn-primary px-8 py-4 rounded-2xl font-bold shadow-lg shadow-blue-100">
+                    Contacter le support légal
+                </a>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        const translations = {
+            fr: {
+                title: "Connecter les marques et les créateurs.",
+                subtitle: "Conditions d'utilisation pour Skollab Marque & Skollab Creator.",
+                footerTitle: "Une question sur vos données ?",
+                footerDesc: "Notre équipe juridique est là pour vous aider à comprendre comment Skollab protège votre activité.",
+                sections: [
+                    {
+                        title: "1. Le Rôle de Skollab",
+                        content: "Skollab est une plateforme de mise en relation. Nous facilitons la découverte et la collaboration entre les marques locales et les créateurs de contenu au Togo. Skollab n'est pas une agence de publicité ni un employeur."
+                    },
+                    {
+                        title: "2. Responsabilité des Collaborations",
+                        content: "Les contrats, accords et paiements négociés en dehors de la plateforme ou via nos outils de mise en relation engagent uniquement la Marque et le Créateur. **Skollab décline toute responsabilité en cas de litige commercial, de non-respect des livrables ou de défaut de paiement.** Nous recommandons de toujours formaliser vos échanges."
+                    },
+                    {
+                        title: "3. Propriété Intellectuelle",
+                        content: "Sauf accord contraire écrit entre les parties, le créateur reste propriétaire de son image, mais concède à la marque une licence d'utilisation pour les contenus produits dans le cadre de la mission définie sur Skollab."
+                    },
+                    {
+                        title: "4. Skollab Creator vs Skollab Marque",
+                        content: "Les créateurs acceptent que leur profil (statistiques, portfolio) soit visible par les marques inscrites. Les marques s'engagent à ne pas utiliser les données des créateurs à des fins de spam ou de harcèlement."
+                    },
+                    {
+                        title: "5. Signalement et Abus",
+                        content: "Tout comportement frauduleux, usurpation d'identité ou non-respect des engagements peut entraîner une suspension définitive du compte Skollab (Marque ou Créateur) sans préavis."
+                    }
+                ]
+            },
+            en: {
+                title: "Connecting brands and creators.",
+                subtitle: "Terms of use for Skollab Brand & Skollab Creator.",
+                footerTitle: "Any question about your data?",
+                footerDesc: "Our legal team is here to help you understand how Skollab protects your business.",
+                sections: [
+                    {
+                        title: "1. Skollab's Role",
+                        content: "Skollab is a connection platform. We facilitate discovery and collaboration between local brands and content creators in Togo. Skollab is not an advertising agency nor an employer."
+                    },
+                    {
+                        title: "2. Responsibility for Collaborations",
+                        content: "Contracts, agreements, and payments negotiated outside the platform or via our connection tools involve only the Brand and the Creator. **Skollab disclaims all liability in the event of a commercial dispute, non-compliance with deliverables, or payment default.** We recommend always formalizing your exchanges."
+                    },
+                    {
+                        title: "3. Intellectual Property",
+                        content: "Unless otherwise agreed in writing between the parties, the creator remains the owner of their image but grants the brand a license to use the content produced as part of the mission defined on Skollab."
+                    },
+                    {
+                        title: "4. Skollab Creator vs Skollab Brand",
+                        content: "Creators agree that their profile (stats, portfolio) will be visible to registered brands. Brands agree not to use creator data for spam or harassment purposes."
+                    },
+                    {
+                        title: "5. Reporting and Abuse",
+                        content: "Any fraudulent behavior, identity theft, or breach of commitments may result in the permanent suspension of the Skollab account (Brand or Creator) without notice."
+                    }
+                ]
+            }
+        };
+
+        function setLanguage(lang) {
+            const data = translations[lang];
+            
+            document.getElementById('main-title').innerText = data.title;
+            document.getElementById('sub-title').innerText = data.subtitle;
+            document.getElementById('footer-title').innerText = data.footerTitle;
+            document.getElementById('footer-desc').innerText = data.footerDesc;
+
+            document.getElementById('btn-fr').classList.toggle('active', lang === 'fr');
+            document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+
+            const container = document.getElementById('content');
+            container.innerHTML = data.sections.map(s => `
+                <section class="section-card">
+                    <h2 class="text-xl font-bold mb-3 tracking-tight">${s.title}</h2>
+                    <p class="text-gray-600 leading-relaxed">${s.content}</p>
+                </section>
+            `).join('');
+        }
+
+        window.onload = () => setLanguage('fr');
+    </script>
+</body>
+</html>
